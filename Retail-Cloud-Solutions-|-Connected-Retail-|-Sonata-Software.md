@@ -1,0 +1,1 @@
+Sonata Connected Retail provides [retail cloud solutions](https://www.sonata-software.com/industries/retail) and digital transformation for the retail sector. Craft personalized customer journey and seamless shopping experiences across digital and physical spaces with intelligent retail solutions.
